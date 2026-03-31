@@ -1,0 +1,56 @@
+*{
+    margin: 0px;
+}
+body{
+    background:linear-gradient(to right, #9491e2 ,#aff2d8);
+}
+h1{
+    text-align: center;
+    font-size: 60px;
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+img{
+    display: block;
+    margin: 20px auto;
+}
+h3{
+    font-size: 2rem;
+    text-align: center;
+    padding: 15px 0px;
+    text-decoration: underline;
+}
+.movieinfo{
+    margin: 0px 100px;
+    display: flex;
+    gap: 50px;
+    padding: 20px;
+    border: 2px solid black;
+    /* border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px; */
+    border-radius: 30px;
+    background-color: #e8bdf9;
+}
+table{
+    text-align: center;
+    font-size: 2rem;
+    border-collapse: collapse;
+}
+.home{
+    text-align: center;
+    margin: 40px;
+    
+}
+.home a{
+    padding: 20px;
+    background-color: black;
+    border-radius: 20px;
+    text-decoration: none;
+    color: white;
+}
+.home a:hover{
+    background-color: #9491e2  ;
+    color: black;
+    transition: 0.3s ease;
+}

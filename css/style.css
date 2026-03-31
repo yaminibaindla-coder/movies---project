@@ -1,0 +1,36 @@
+body{
+    background:linear-gradient(to right, #9491e2 ,#aff2d8);
+}
+/* it is the navbar hearder of logo and title */
+header{
+    display: flex;
+   justify-content: space-between;
+   padding: 10px 50px;
+background-color: black;
+color: white;
+}
+/* it is the hero marquee section for the images */
+.heromarquee{
+    padding: 50px 0px;
+    background:url(../images/land_5.png) center ;
+    /* background-color: black; */
+}
+/* it is the side heading for sections for the latest movies title */
+.sideheading{  
+    color: black;
+    text-align: center;
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+/* it is the latest movies section for the movie posters */
+.latestmovies{
+    display: flex;
+    grid-template-columns: repeat(5,1fr);
+    gap: 50px;
+}
+/* it is the link styling for the movie posters */
+.latestmovies a{
+    /* margin: 20px;
+    transition: transform 0.3s ease; */
+    text-align: center;
+}
